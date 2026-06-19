@@ -1,0 +1,13 @@
+{
+  "name": "project-portal-root",
+  "version": "1.0.0",
+  "description": "Root workspace workspace for ProjectPortal task manager app",
+  "scripts": {
+    "test": "npm --prefix backend test",
+    "start-backend": "npm --prefix backend start",
+    "start-frontend": "npm --prefix frontend run dev",
+    "install-backend": "npm --prefix backend install",
+    "install-frontend": "npm --prefix frontend install",
+    "install-all": "npm run install-backend && npm run install-frontend"
+  }
+}
