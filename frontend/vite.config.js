@@ -1,8 +1,3 @@
-const { defineConfig } = require('vite');
-const react = require('@vitejs/plugin-react');
-
-// We use CommonJS or ES modules depending on package type. Since we specified "type": "module" in frontend/package.json, we should write it in ES Module syntax.
-// Let's rewrite it in ES Module syntax!
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
