@@ -68,7 +68,20 @@ const Login = ({ onLoginSuccess, onNavigate }) => {
           </div>
 
           <div className="form-group" style={{ marginBottom: '2rem' }}>
-            <label className="form-label" htmlFor="password">Password</label>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <label className="form-label" htmlFor="password">Password</label>
+              <a 
+                href="#forgot-password" 
+                className="auth-link" 
+                style={{ fontSize: '0.875rem', marginBottom: '0.5rem', textDecoration: 'none' }}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigate('forgot-password');
+                }}
+              >
+                Forgot Password?
+              </a>
+            </div>
             <input
               id="password"
               type="password"

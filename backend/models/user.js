@@ -34,6 +34,14 @@ const User = sequelize.define('User', {
       len: [6, 100],
     },
   },
+  reset_password_token: {
+    type: DataTypes.STRING,
+    allowNull: true,
+  },
+  reset_password_expires: {
+    type: DataTypes.DATE,
+    allowNull: true,
+  },
 }, {
   hooks: {
     beforeCreate: async (user) => {

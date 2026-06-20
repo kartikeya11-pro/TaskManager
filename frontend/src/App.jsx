@@ -4,11 +4,14 @@ import Dashboard from './pages/Dashboard';
 import AddTask from './pages/AddTask';
 import Login from './pages/Login';
 import Register from './pages/Register';
+import ForgotPassword from './pages/ForgotPassword';
+import ResetPassword from './pages/ResetPassword';
 import { authService } from './services/authService';
 
 function App() {
   const [user, setUser] = useState(null);
-  const [page, setPage] = useState('login'); // login, register, dashboard, add-task, edit-task
+  const [page, setPage] = useState('login'); // login, register, dashboard, add-task, edit-task, forgot-password, reset-password
+  const [resetToken, setResetToken] = useState('');
   const [selectedTaskForEdit, setSelectedTaskForEdit] = useState(null);
   const [initializing, setInitializing] = useState(true);
 
@@ -87,6 +90,22 @@ function App() {
           <Register 
             onRegisterSuccess={handleRegisterSuccess} 
             onNavigate={handleNavigate} 
+          />
+        );
+      }
+      if (page === 'forgot-password') {
+        return (
+          <ForgotPassword 
+            onNavigate={handleNavigate} 
+            onSetResetToken={setResetToken}
+          />
+        );
+      }
+      if (page === 'reset-password') {
+        return (
+          <ResetPassword 
+            onNavigate={handleNavigate} 
+            defaultToken={resetToken}
           />
         );
       }

@@ -39,7 +39,7 @@ const Navbar = ({ user, onNavigate, onLogout }) => {
                 <div className="avatar">
                   {user.username ? user.username.charAt(0).toUpperCase() : 'U'}
                 </div>
-                <span style={{ display: 'none', md: 'inline' }}>
+                <span className="navbar-username">
                   {user.username}
                 </span>
               </div>
