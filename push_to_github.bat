@@ -29,15 +29,14 @@ echo Committing changes...
 git commit -m "Implement Forgot and Reset Password features"
 
 echo.
-echo Pushing to GitHub (origin)...
+echo Renaming local branch to 'main'...
+git branch -M main
+
+echo.
+echo Force-pushing entire project to GitHub (main branch)...
 echo (If prompted, please authenticate with your GitHub credentials)
 echo.
-git push -u origin main
-if %errorlevel% neq 0 (
-    echo.
-    echo Trying master branch instead...
-    git push -u origin master
-)
+git push -f -u origin main
 
 echo.
 echo ============================================
